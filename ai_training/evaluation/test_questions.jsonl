@@ -1,0 +1,10 @@
+
+{"instruction":"At what temperature does water boil at sea level under normal atmospheric pressure?","language":"English","category":"science","expected_facts":["About 100 degrees Celsius","At normal atmospheric pressure"],"status":"draft"}
+{"instruction":"Does the Moon produce its own light?","language":"English","category":"science","expected_facts":["No","The Moon reflects sunlight"],"status":"draft"}
+{"instruction":"Which part of a plant mainly absorbs water from the soil?","language":"English","category":"science","expected_facts":["Roots","Water is absorbed from the soil"],"status":"draft"}
+{"instruction":"सामान्य वायुदाब पर समुद्र तल में पानी लगभग कितने तापमान पर उबलता है?","language":"Hindi","category":"science","expected_facts":["लगभग 100 डिग्री सेल्सियस","सामान्य वायुदाब"],"status":"draft"}
+{"instruction":"क्या चंद्रमा अपना प्रकाश स्वयं उत्पन्न करता है?","language":"Hindi","category":"science","expected_facts":["नहीं","चंद्रमा सूर्य के प्रकाश को परावर्तित करता है"],"status":"draft"}
+{"instruction":"पौधे का कौन-सा भाग मिट्टी से पानी मुख्य रूप से सोखता है?","language":"Hindi","category":"science","expected_facts":["जड़ें","मिट्टी से पानी का अवशोषण"],"status":"draft"}
+{"instruction":"सामान्य हवा के दबाव में समुंदर के सतह पर पानी लगभग कतना तापमान पर उबेला?","language":"Bhojpuri","category":"science","expected_facts":["लगभग 100 डिग्री सेल्सियस","सामान्य वायुदाब"],"status":"draft"}
+{"instruction":"चाँद अपना रोशनी खुद बनावेला का?","language":"Bhojpuri","category":"science","expected_facts":["ना","चाँद सूरज के रोशनी के परावर्तित करेला"],"status":"draft"}
+{"instruction":"पौधा के कवन हिस्सा माटी से पानी सोखेला?","language":"Bhojpuri","category":"science","expected_facts":["जड़","माटी से पानी के अवशोषण"],"status":"draft"}
