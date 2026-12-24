@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+.venv-*/
+venv/
+venv*/
+__pycache__/
+*.py[cod]
+
+models/
+chroma_db/
+data/*.db
+*.sqlite
+*.sqlite3
+
+model-training/dataset/raw/
+model-training/dataset/review/
+
+# Exclude unused Bhojpuri components and datasets
+ai_engine/compare_bhojpuri_collections.py
+language_rag/
+model-training/dataset/bhojpuri_language*.jsonl
+model-training/dataset/candidates/
+model-training/dataset/processed/bhojpuri/
+model-training/scripts/*bhojpuri*.py
+
+# Exclude backup files
+**/*backup*.py
